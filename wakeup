@@ -1,0 +1,2 @@
+#!/bin/bash
+/opt/homebrew/bin/brew upgrade claude-code >> /tmp/upgrade-claude-code.log 2>&1
